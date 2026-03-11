@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link rel="stylesheet"
+href="https://ui5.sap.com/resources/sap/ui/core/themes/sap_horizon/library.css">
+
+<script
+src="https://ui5.sap.com/resources/sap-ui-core.js"
+data-sap-ui-theme="sap_horizon"
+data-sap-ui-libs="sap.m"
+data-sap-ui-xx-waitForTheme="true">
+</script>
+
+<script>
+sap.ui.getCore().attachInit(function () {
+
+new sap.m.Shell({
+app: new sap.m.App({
+pages: [
+new sap.m.Page({
+title: "SAP Fiori Launchpad",
+content: [
+
+new sap.m.TileContainer({
+tiles: [
+
+new sap.m.StandardTile({
+title: "Ankush Mahajan",
+info: "SAP Architect Portfolio",
+icon: "sap-icon://employee",
+
+press: function(){
+window.location="index.html";
+}
+
+})
+
+]
+
+})
+
+]
+
+})
+]
+})
+
+}).placeAt("content");
+
+});
+</script>
+
+</head>
+
+<body class="sapUiBody">
+<div id="content"></div>
+</body>
+</html>
